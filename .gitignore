@@ -1,0 +1,10 @@
+# Roblox temporary lock files
+*.rbxl.lock
+*.rbxlx.lock
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
